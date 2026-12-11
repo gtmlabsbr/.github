@@ -13,7 +13,7 @@ Desenvolvemos e operamos produtos digitais que organizam informações, simplifi
   [FloripaTrip](https://floripatrip.com) · [GaropabaTrip](https://garopabatrip.com) · [BombinhasTrip](https://bombinhastrip.com) · [SerraGauchaTrip](https://serragauchatrip.com.br) · [SerraCatarinenseTrip](https://serracatarinensetrip.com.br)
 
 - **Qual sistema ou fornecedor contratar para a empresa?**  
-  [Usamos](https://usamos.com.br) (CRM imobiliário, contabilidade online e sistema financeiro) · [Melhor Seguro Fiança](https://melhorsegurofianca.com.br)
+  [Usamos](https://usamos.com.br) (CRM imobiliário, CRM de vendas, contabilidade online e sistema financeiro) · [Melhor Seguro Fiança](https://melhorsegurofianca.com.br)
 
 - **O que cabe na minha casa?**  
   [Espaços Pequenos](https://espacospequenos.com.br)
