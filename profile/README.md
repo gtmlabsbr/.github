@@ -4,7 +4,7 @@ Tecnologia e inteligência para produtos digitais.
 
 Desenvolvemos e operamos produtos digitais que organizam informações, simplificam escolhas e atendem a necessidades reais.
 
-### Nossos produtos
+### Cada produto responde a uma pergunta
 
 - **Qual praia vale a pena hoje?**  
   [PraiasHoje](https://praiashoje.com.br) · [Playas Hoy](https://playashoy.mx) · [La Playa Hoy](https://laplayahoy.es)
@@ -18,6 +18,8 @@ Desenvolvemos e operamos produtos digitais que organizam informações, simplifi
 - **O que cabe na minha casa?**  
   [Espaços Pequenos](https://espacospequenos.com.br)
 
-A GTM Labs reúne estratégia, tecnologia e operação para transformar oportunidades em produtos digitais sustentáveis.
+Todos os produtos seguem a mesma política editorial: fontes declaradas, critérios definidos pelo produto e correção assim que um erro é confirmado. As comissões de afiliado não influenciam recomendações nem posições. Assim, você sabe de onde vêm as informações e como elas foram avaliadas.
+
+O GTM Labs combina estratégia, construção e operação para lançar, posicionar e fazer crescer produtos e negócios.
 
 [gtmlabs.com.br](https://gtmlabs.com.br) · [Política editorial](https://gtmlabs.com.br/politica-editorial/)
