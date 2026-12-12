@@ -20,6 +20,6 @@ Desenvolvemos e operamos produtos digitais que organizam informações, simplifi
 
 Todos os produtos seguem a mesma política editorial: fontes declaradas, critérios definidos pelo produto e correção assim que um erro é confirmado. As comissões de afiliado não influenciam recomendações nem posições. Assim, você sabe de onde vêm as informações e como elas foram avaliadas.
 
-A GTM Labs reúne estratégia, tecnologia e operação para transformar oportunidades em produtos digitais sustentáveis.
+O GTM Labs combina estratégia, construção e operação para lançar, posicionar e fazer crescer produtos e negócios.
 
 [gtmlabs.com.br](https://gtmlabs.com.br) · [Política editorial](https://gtmlabs.com.br/politica-editorial/)
