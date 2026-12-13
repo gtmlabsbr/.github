@@ -2,18 +2,18 @@
 
 Tecnologia e inteligência para produtos digitais.
 
-Desenvolvemos e operamos produtos digitais que organizam informações, simplificam escolhas e atendem a necessidades reais.
+Desenvolvemos e operamos produtos digitais que transformam informação em ferramentas para comparar, decidir e descobrir.
 
 ### Nossos produtos
+
+- **Qual sistema ou fornecedor contratar para a empresa?**  
+  [Usamos](https://usamos.com.br) (CRM imobiliário, CRM de vendas, contabilidade online e sistema financeiro) · [Melhor Seguro Fiança](https://melhorsegurofianca.com.br)
 
 - **Qual praia vale a pena hoje?**  
   [PraiasHoje](https://praiashoje.com.br) · [Playas Hoy](https://playashoy.mx) · [La Playa Hoy](https://laplayahoy.es)
 
 - **Onde ficar e o que fazer no destino?**  
   [FloripaTrip](https://floripatrip.com) · [GaropabaTrip](https://garopabatrip.com) · [BombinhasTrip](https://bombinhastrip.com) · [SerraGauchaTrip](https://serragauchatrip.com.br) · [SerraCatarinenseTrip](https://serracatarinensetrip.com.br)
-
-- **Qual sistema ou fornecedor contratar para a empresa?**  
-  [Usamos](https://usamos.com.br) (CRM imobiliário, CRM de vendas, contabilidade online e sistema financeiro) · [Melhor Seguro Fiança](https://melhorsegurofianca.com.br)
 
 - **O que cabe na minha casa?**  
   [Espaços Pequenos](https://espacospequenos.com.br)
